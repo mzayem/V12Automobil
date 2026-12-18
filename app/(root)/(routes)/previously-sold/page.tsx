@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import PageHeading from "@/components/ui/PageHeading";
 // import SoldSection from "@/components/about/SoldSection";
 import PreviouslySoldLocalGrid from "@/components/about/PreviouslySoldLocalGrid";
@@ -7,9 +7,11 @@ import CtaBand from "@/components/ui/CtaBand";
 // import InventoryPagination from "@/components/inventory/InventoryPagination";
 // import { getPreviouslySoldStock } from "@/actions/get-previously-sold-stock";
 
-export const metadata: Metadata = {
-  title: "Previously Sold | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Previously Sold | V12 Automobil",
+  "Browse a selection of prestige and performance cars previously sold by V12 Automobil and explore the models that have passed through our showroom.",
+  "/previously-sold",
+);
 
 // const PAGE_SIZE = 12;
 

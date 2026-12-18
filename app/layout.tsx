@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bebas_Neue, Geist_Mono, Geist } from "next/font/google";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NextTopLoader from "nextjs-toploader";
@@ -20,7 +21,6 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://www.v12automobil.co.uk";
 const SITE_TITLE = "V12 Automobil | Prestige and Performance Cars";
 const SITE_DESCRIPTION =
   "Prestige and Performance Cars. Carefully selected, personally assessed & passionately sold.";

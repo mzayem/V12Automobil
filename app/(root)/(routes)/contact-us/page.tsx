@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import PageHeading from "@/components/ui/PageHeading";
 import { StaggerGroup, StaggerItem } from "@/components/motion/Reveal";
 import { CONTACT } from "@/lib/data";
 
-export const metadata: Metadata = {
-  title: "Contact Us | V12 Automobil",
-  description:
-    "Get in touch with V12 Automobil by phone, email, or visit us in Pimlico, London.",
-};
+export const metadata = pageMetadata(
+  "Contact Us | V12 Automobil",
+  "Contact V12 Automobil in Pimlico, London. Find our showroom address, phone number and email to arrange a viewing or discuss a car.",
+  "/contact-us",
+);
 
 const MAPS_EMBED_SRC = `https://www.google.com/maps?q=${encodeURIComponent(
   CONTACT.address,

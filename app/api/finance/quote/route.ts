@@ -22,15 +22,20 @@ export async function POST(request: NextRequest) {
   const { stockId, ...selection } = parsed.data;
 
   // Price and vehicle details always come from DealerKit, never the client.
-  let car;
+  let stock;
   try {
-    ({ data: car } = await getStock(stockId));
+    stock = await getStock(stockId);
   } catch {
-    return Response.json({ error: "Vehicle not found" }, { status: 404 });
+    return Response.json(
+      { error: "Unable to check availability right now" },
+      { status: 503 },
+    );
   }
+  if (!stock)
+    return Response.json({ error: "Vehicle not found" }, { status: 404 });
 
   try {
-    const quotes = await calculateFinance(car, selection);
+    const quotes = await calculateFinance(stock.data, selection);
     return Response.json({ quotes });
   } catch (error) {
     console.error(error);

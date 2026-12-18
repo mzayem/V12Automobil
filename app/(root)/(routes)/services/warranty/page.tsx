@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import PageHeading from "@/components/ui/PageHeading";
 import WarrantyBenefits from "@/components/services/WarrantyBenefits";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Warranty | V12 Automobil",
-  description:
-    "The most comprehensive and advanced warranty cover available, protecting your investment against unexpected issues and high repair costs.",
-};
+export const metadata = pageMetadata(
+  "Warranty | V12 Automobil",
+  "Explore the benefits of warranty cover for your car. Ask V12 Automobil about the options available, what they include and how much they cost.",
+  "/services/warranty",
+);
 
 export default function WarrantyPage() {
   return (

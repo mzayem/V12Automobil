@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { Loader2 } from "lucide-react";
 import { Slider } from "@/components/ui/slider";
 import { cn } from "@/lib/utils";
-import PoweredBy from "@/components/finance/PoweredBy";
 import type {
   FinanceProductOptions,
   FinanceQuote,
@@ -284,8 +283,6 @@ export default function FinanceCalculator({
                   </div>
                 ))}
               </dl>
-
-              {/* <PoweredBy lender={quote.lender} className="mt-4" /> */}
             </>
           ) : (
             <p className="font-serif text-sm text-muted">

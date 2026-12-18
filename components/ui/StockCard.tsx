@@ -14,8 +14,7 @@ import {
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { REVEAL_EASE } from "@/components/motion/Reveal";
-import { StockCardVehicle } from "@/lib/stock-card";
-const MAX_CARD_PHOTOS = 10;
+import type { StockCardVehicle } from "@/lib/stock-card";
 
 const currency = new Intl.NumberFormat("en-GB", {
   style: "currency",
@@ -27,17 +26,8 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
   const [index, setIndex] = useState(0);
   const [api, setApi] = useState<CarouselApi>();
 
-  const images = [...car.images]
-    .sort((a, b) => a.order - b.order)
-    .slice(0, MAX_CARD_PHOTOS);
+  const { images } = car;
   const hasMultiple = images.length > 1;
-
-  // const engineDisplay = [
-  //   car.engineSize ? `${(car.engineSize / 1000).toFixed(1)}L` : null,
-  //   car.cylinders ? `V${car.cylinders}` : null,
-  // ]
-  //   .filter(Boolean)
-  //   .join(" ");
 
   useEffect(() => {
     if (!api) return;
@@ -103,7 +93,7 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
                   )}
                   <Image
                     src={image.url}
-                    alt={`${car.manufacturer} ${car.model} — photo ${i + 1}`}
+                    alt={`${car.manufacturer} ${car.model} photo ${i + 1}`}
                     fill
                     quality={100}
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
@@ -159,7 +149,6 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
       >
         <h3 className="font-display text-2xl tracking-wide text-bianco transition-colors group-hover:text-rosso">
           {car.manufacturer} {car.model}
-          {/* {engineDisplay && `${engineDisplay}`} */}
         </h3>
         <p className="font-display shrink-0 text-xl font-bold tracking-wide text-bianco">
           £{car.price.toLocaleString()}

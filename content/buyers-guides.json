@@ -1,0 +1,804 @@
+[
+  {
+    "make": "Aston Martin",
+    "model": "DB11",
+    "intro": "Settle into the low seat of a DB11 and you can see the long bonnet stretch out ahead. Would you choose the sound of the Volante’s V8 with the roof down or the surge of the AMR’s V12?",
+    "checks": [
+      {
+        "question": "How do the V8 and V12 DB11s feel on the road?",
+        "answer": "The V8 has a deep, distinct beat that comes through beautifully as you accelerate out of a bend. The V12 delivers a smoother swell of power that suits a long stretch of open road."
+      },
+      {
+        "variant": "AMR",
+        "question": "What sets the DB11 AMR apart from the original V12?",
+        "answer": "The AMR’s V12 displaces 5.2 litres and uses two turbochargers. Aston Martin increased its power and sharpened the way the car turns into a bend. Select Sport and you’ll hear a more pronounced exhaust note too."
+      },
+      {
+        "variant": "Volante",
+        "question": "What makes the DB11 Volante a grand tourer for every season?",
+        "answer": "Aston Martin uses eight layers of fabric in the roof to insulate the cabin from wind and weather. It folds away in 14 seconds, so even a short spell of sunshine is enough to enjoy the V8 with the roof down."
+      },
+      {
+        "question": "Which design detail is worth a closer look?",
+        "answer": "Follow the line of the clamshell bonnet over the front wings. Aston Martin forms it in a single piece, so as you walk round the car you can see the reflection of the sky flow over the wheel arches."
+      }
+    ],
+    "slug": "aston-martin-db11"
+  },
+  {
+    "make": "Aston Martin",
+    "model": "DBS",
+    "intro": "The original DBS had four seats and made its screen debut alongside George Lazenby. Decades later, the V12 coupé put the DBS name back on the big screen with Daniel Craig at the wheel.",
+    "checks": [
+      {
+        "question": "Which Aston Martin DBS did James Bond drive?",
+        "answer": "George Lazenby drove the original DBS in On Her Majesty’s Secret Service. Daniel Craig’s V12 DBS appeared in Casino Royale before production began in 2007 and returned for the opening sequence of Quantum of Solace."
+      },
+      {
+        "question": "Why does the manual V12 DBS appeal to keen drivers?",
+        "answer": "Between 2007 and 2012, Aston Martin offered its 5,935 cc V12 with a manual gearbox and six forward gears. Choosing the moment to change up lets you enjoy the way the engine note builds through the revs."
+      },
+      {
+        "question": "How does the DBS Volante compare with the coupé?",
+        "answer": "The DBS Volante joined the range in 2009. With the roof down you hear every change in the V12’s note as you accelerate. The coupé’s appeal lies in that unbroken sweep from windscreen to tail."
+      }
+    ],
+    "slug": "aston-martin-dbs"
+  },
+  {
+    "make": "Audi",
+    "model": "Q7",
+    "intro": "With seven seats, the Q7 gives you several ways to divide the cabin between passengers and luggage. The clever part is how easily you can change that balance from one trip to the next.",
+    "checks": [
+      {
+        "question": "How do the Audi Q7’s seven seats work for family trips?",
+        "answer": "In a Q7 with seven seats, the two seats in the third row fold into the boot floor. Raise one and six people can travel together with space for luggage alongside the sixth passenger."
+      },
+      {
+        "question": "What does adaptive air suspension bring to the Q7?",
+        "answer": "Where fitted, adaptive air suspension helps the Q7 maintain its ride height as passengers and luggage come aboard. Audi drive select also lets you choose a softer setting for long motorway journeys."
+      },
+      {
+        "variant": "Vorsprung 55",
+        "question": "How do I read the Audi Q7 Vorsprung 55 badge?",
+        "answer": "Audi uses 55 to identify a power band. Vorsprung is the equipment level. TFSI denotes turbocharged petrol power, while TFSI e adds an electric motor and a battery you can charge at home or at a public charging point."
+      }
+    ],
+    "slug": "audi-q7"
+  },
+  {
+    "make": "Audi",
+    "model": "Q8",
+    "intro": "The Q8 takes the high driving position of a large Audi SUV and pairs it with a sweeping roofline and frameless side windows. The cabin seats five, with plenty of space for adults in both rows.",
+    "checks": [
+      {
+        "question": "How does the Audi Q8 suit four adults on a long trip?",
+        "answer": "The wide rear bench gives two adults room to spread out. On versions with the sliding rear seat, passengers can move the bench back for extra knee room or forward to make space for another suitcase."
+      },
+      {
+        "variant": "RS Q8",
+        "question": "What gives the Audi RS Q8 its distinctive character?",
+        "answer": "The RS Q8’s V8 has a capacity of four litres and two turbochargers. You get a deep exhaust note and strong acceleration from low revs. Audi’s quattro system shares the power between both axles as you accelerate out of a bend."
+      },
+      {
+        "variant": "Vorsprung",
+        "question": "What makes an Audi Q8 Vorsprung appealing for everyday driving?",
+        "answer": "Equipment varies by year. On versions with a panoramic glass roof, the extra daylight reaches right into the back seats. Where fitted, the parking cameras give an overhead view of the Q8 as you ease into a bay."
+      }
+    ],
+    "slug": "audi-q8"
+  },
+  {
+    "make": "Audi",
+    "model": "R8",
+    "intro": "An early R8 with a metal gear gate gives you a very different experience from a later V10 with paddles. The gearbox is a good place to start a shortlist.",
+    "checks": [
+      {
+        "question": "Can I buy an Audi R8 with a manual gearbox?",
+        "answer": "Audi offered a gated manual on the first generation. The second generation uses the S tronic gearbox with two clutches. Look for the gear gate and clutch pedal if a manual is essential."
+      },
+      {
+        "variant": "Spyder",
+        "question": "What sort of roof does the R8 Spyder have?",
+        "answer": "The Spyder has a powered fabric hood. Try the car with the hood raised and lowered to compare visibility and the sound of the engine behind the seats."
+      },
+      {
+        "question": "Does every Audi R8 have quattro?",
+        "answer": "Audi produced both quattro and rear driven versions of the R8. Look for RWS or RWD in the specification and confirm the drive layout on the individual car."
+      },
+      {
+        "question": "How can I tell the two generations apart inside?",
+        "answer": "The first generation has conventional analogue instruments. In the second, the Audi virtual cockpit puts the main displays, including navigation where fitted, directly in front of the driver."
+      }
+    ],
+    "slug": "audi-r8",
+    "aliases": ["R8 Spyder"]
+  },
+  {
+    "make": "Bentley",
+    "model": "Continental GT",
+    "intro": "A Continental GT can look restrained outside and reveal a very personal combination of veneers, hides and stitching inside. Ask to see the materials in daylight.",
+    "checks": [
+      {
+        "question": "Which engines are available in the Continental GT?",
+        "answer": "Earlier generations include W12 and V8 versions. The latest generation pairs a V8 with an electric motor and a battery that can be charged externally. Check the generation as well as the badge."
+      },
+      {
+        "question": "Is the Continental GT a four seater?",
+        "answer": "The coupé has two front and two rear seats. Set the driver’s seat for your height before trying the rear seats, particularly if adults will regularly travel with you."
+      },
+      {
+        "question": "What is the Bentley Rotating Display?",
+        "answer": "On cars with this option, the centre panel turns to show a touchscreen, three analogue instruments or a continuous section of veneer. The change is easiest to appreciate from the passenger seat."
+      },
+      {
+        "question": "How do I compare two Mulliner specifications?",
+        "answer": "Ask for each factory build sheet. Mulliner can refer to a particular model or to individual design choices, so compare the wheels, upholstery, veneer and stitching on each car."
+      }
+    ],
+    "slug": "bentley-continental-gt",
+    "aliases": ["Continental GT Speed"]
+  },
+  {
+    "make": "BMW",
+    "model": "1 Series",
+    "intro": "The 1 Series packs several distinct driving experiences into a compact hatchback. Early cars send power to the rear wheels, while the agile 128ti puts its power through the front wheels.",
+    "checks": [
+      {
+        "question": "Which wheels drive the BMW 1 Series?",
+        "answer": "Most 1 Series hatchbacks from the first two generations send power to the rear wheels. The third generation switched to the front wheels as standard. Versions with xDrive send power to all four wheels."
+      },
+      {
+        "variant": "128ti",
+        "question": "Why choose the BMW 1 Series 128ti as a hot hatch?",
+        "answer": "The 128ti pairs a turbocharged petrol engine with a mechanical differential that limits slip between the front wheels. As you accelerate through a bend, the differential helps the front tyre with more grip put the power down."
+      },
+      {
+        "question": "What changes inside a BMW 1 Series with M Sport trim?",
+        "answer": "M Sport brings some of its most noticeable touches to the driving position. Depending on the model year, these include a thicker M steering wheel, more pronounced seat bolsters and distinctive upholstery with contrast stitching."
+      }
+    ],
+    "slug": "bmw-1-series"
+  },
+  {
+    "make": "BMW",
+    "model": "2 Series",
+    "intro": "The 2 Series range spans the low, sleek Coupé, the Gran Coupé and the taller Active Tourer. The Coupé has two doors, the Gran Coupé has four and the Active Tourer adds a large rear hatch.",
+    "checks": [
+      {
+        "question": "Which BMW 2 Series body style suits my routine?",
+        "answer": "The Coupé puts the driver low in the car. The Gran Coupé keeps a flowing roofline and gives rear passengers their own doors, while the Active Tourer offers a higher seating position and easy access to the boot."
+      },
+      {
+        "variant": "220i M Sport",
+        "question": "How does the BMW 2 Series 220i M Sport Coupé feel to drive?",
+        "answer": "The 220i Coupé’s turbocharged petrol engine has four cylinders and sends power to the rear wheels. That leaves the front wheels free to steer, a layout that gives this compact BMW a particularly natural feel on winding roads."
+      },
+      {
+        "question": "How can I use the 2 Series Coupé’s shift paddles?",
+        "answer": "On an automatic Coupé fitted with paddles, a pull on the left paddle selects a lower gear. It’s a useful way to bring the engine into its strongest rev range before a climb while keeping both hands on the wheel."
+      }
+    ],
+    "slug": "bmw-2-series"
+  },
+  {
+    "make": "BMW",
+    "model": "M3",
+    "intro": "The M3 made its name by bringing BMW’s motorsport engineering to a road car you could use every day. The modern Saloon and Touring take that idea in two distinct directions. Both use a turbocharged engine with six cylinders in line.",
+    "checks": [
+      {
+        "question": "How much can I personalise the way a BMW M3 drives?",
+        "answer": "On recent M3s, the red M1 and M2 steering wheel buttons recall two saved combinations of settings. You can pair relaxed damping with a responsive engine for country roads and keep a gentler throttle setting for town."
+      },
+      {
+        "variant": "Competition",
+        "question": "How does M xDrive change the BMW M3 Competition?",
+        "answer": "On an M3 Competition equipped with M xDrive, all four wheels can put power to the road. The system favours the rear wheels, and selecting 4WD Sport shifts the balance further towards the rear axle."
+      },
+      {
+        "question": "What is Drivelogic on the BMW M3?",
+        "answer": "Drivelogic lets you choose how the M Steptronic gearbox moves through its eight gears. Three shift programmes take you from smooth, measured changes in traffic to quick, decisive shifts under acceleration."
+      },
+      {
+        "variant": "Touring",
+        "question": "How much can the BMW M3 Touring carry?",
+        "answer": "The M3 Touring offers 500 litres of luggage space with the rear seats upright and 1,510 litres with them folded. The separately opening rear window lets you drop a small bag into the boot with the tailgate closed."
+      }
+    ],
+    "slug": "bmw-m3"
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "intro": "The X3’s upright tailgate and square luggage area make particularly good use of its footprint. The M40i adds a petrol engine with six cylinders in line for drivers who enjoy the longer route home.",
+    "checks": [
+      {
+        "question": "Can a BMW X3 carry skis with four people on board?",
+        "answer": "An X3 with a 40/20/40 split rear backrest lets you fold just the narrow centre section. A ski bag can run lengthways through the middle of the car while both outer rear seats stay in use."
+      },
+      {
+        "question": "How does BMW xDrive work in the X3?",
+        "answer": "On an X3 equipped with xDrive, the system varies how much engine power reaches the front and rear wheels as grip changes. It works automatically, which is particularly useful when pulling away on a wet incline."
+      },
+      {
+        "variant": "M40i",
+        "question": "What makes the BMW X3 M40i a good choice for long journeys?",
+        "answer": "The M40i’s turbocharged engine has six cylinders in line and a capacity of three litres. An automatic gearbox with eight gears makes the most of its smooth power delivery, leaving plenty of acceleration in reserve for joining a motorway."
+      }
+    ],
+    "slug": "bmw-x3"
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "intro": "The X4’s roof sweeps down towards a short rear deck, giving it a distinctive coupé profile. Underneath that outline is an SUV with five doors, a high seating position and a wide tailgate.",
+    "checks": [
+      {
+        "question": "How does the BMW X4 combine a coupé shape with SUV practicality?",
+        "answer": "The rear glass lifts with the tailgate, opening up the full width of the luggage area. That makes it easy to load broad items such as a folded pushchair, and the rear backrests fold for longer loads."
+      },
+      {
+        "question": "How does variable sport steering help in the X4?",
+        "answer": "Where fitted, variable sport steering changes how far the front wheels turn for a given movement of the steering wheel. Small inputs feel measured on a motorway, while tighter turns take less movement of the wheel in town."
+      },
+      {
+        "variant": "M40i",
+        "question": "How does the BMW X4 M40i change between Comfort and Sport?",
+        "answer": "Select Sport and the petrol engine responds more eagerly to the throttle. The gearbox holds a lower gear for longer, letting you hear all six cylinders at work. With adaptive M suspension, the dampers can also firm up through bends."
+      }
+    ],
+    "slug": "bmw-x4"
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "intro": "The X5’s split tailgate turns the back of the car into a useful place to pause after a country walk. Families can choose between five and seven seats to make the most of the generous cabin.",
+    "checks": [
+      {
+        "question": "What is the advantage of the BMW X5’s split tailgate?",
+        "answer": "The upper section opens independently, leaving a low barrier that keeps loose items in place when you open the boot on a slope. Fold down the lower section and it becomes a handy ledge for changing muddy boots."
+      },
+      {
+        "question": "Who would benefit from a BMW X5 with seven seats?",
+        "answer": "An X5 with the optional third row gives families two extra seats for the school run or a weekend with friends. Both seats fold into the floor, so the same car can carry five people and their holiday luggage."
+      },
+      {
+        "variant": "xDrive40d",
+        "question": "Why choose a BMW X5 xDrive40d for touring?",
+        "answer": "The diesel engine in the xDrive40d has six cylinders and delivers strong pulling power at low revs. It’s particularly well suited to long, rolling routes where the X5 can climb steadily in a high gear with a full complement of passengers."
+      }
+    ],
+    "slug": "bmw-x5"
+  },
+  {
+    "make": "Ferrari",
+    "model": "458",
+    "intro": "The 458 Italia has its engine behind the seats and a remarkably clear view ahead. On a drive, notice how the V8 changes voice as the needle sweeps round the central dial.",
+    "checks": [
+      {
+        "question": "What engine does the Ferrari 458 Italia use?",
+        "answer": "A naturally aspirated 4.5 litre V8 sits behind the cabin. It builds power as the revs rise and sends it to the rear wheels through a gearbox with two clutches."
+      },
+      {
+        "variant": "Spider",
+        "question": "How does the 458 Spider roof work?",
+        "answer": "The metal roof folds in two sections into the space above the engine. You can also move the rear glass independently, which lets you hear more of the engine with the roof closed."
+      },
+      {
+        "variant": "Speciale",
+        "question": "How does the Speciale differ from the Italia?",
+        "answer": "The Speciale uses a more powerful version of the V8 and a lighter cabin with a greater emphasis on track driving. Look at the front air intakes and the way the exhaust outlets frame the rear diffuser."
+      },
+      {
+        "question": "Where are the indicators on a 458?",
+        "answer": "Ferrari put the indicator buttons on the steering wheel. Try them along with the lights and wipers while stationary so the layout feels familiar before you set off."
+      }
+    ],
+    "slug": "ferrari-458",
+    "aliases": ["458 Italia", "458 Spider", "458 Speciale"]
+  },
+  {
+    "make": "Ferrari",
+    "model": "488",
+    "intro": "Look just behind the doors of a 488 and you will see a deep air intake divided into two channels. The shape is one of the easiest ways to tell it apart from the earlier 458.",
+    "checks": [
+      {
+        "question": "What changed between the 458 and 488?",
+        "answer": "The 488 GTB introduced a 3.9 litre V8 with two turbochargers in place of the 458 Italia’s naturally aspirated 4.5 litre V8. The difference is particularly noticeable when accelerating in a higher gear."
+      },
+      {
+        "variant": "Spider",
+        "question": "Does the 488 Spider have a fabric roof?",
+        "answer": "The Spider has a retractable hardtop. Its two panels fold away behind the seats, so the luggage compartment in the nose remains available when the roof is down."
+      },
+      {
+        "variant": "Pista",
+        "question": "What does Pista mean on a Ferrari 488?",
+        "answer": "Pista is Italian for track. The Pista uses racing knowledge in features such as the S duct, which directs air through the front bodywork to create downforce."
+      },
+      {
+        "question": "What should I compare between two 488 interiors?",
+        "answer": "Start with the shape and adjustment of the seats. The optional racing seats come in different sizes. Try the driving position with your hands on the wheel and your feet resting comfortably on the pedals."
+      }
+    ],
+    "slug": "ferrari-488",
+    "aliases": ["488 GTB", "488 Spider", "488 Pista"]
+  },
+  {
+    "make": "Ferrari",
+    "model": "F8",
+    "intro": "The F8 Tributo brings back four round rear lights and a louvred screen above the engine. A look in the rear view mirror gives you a very different perspective from the F8 Spider.",
+    "checks": [
+      {
+        "question": "What does Tributo refer to?",
+        "answer": "Ferrari chose the name as a tribute to its V8 engine. The Tributo uses a 3.9 litre V8 with two turbochargers, mounted behind the seats."
+      },
+      {
+        "variant": "Spider",
+        "question": "Does the F8 Spider use the same engine as the Tributo?",
+        "answer": "Both versions use the turbocharged V8 rated by Ferrari at 720 cv. The Spider adds a folding hardtop and a different rear deck."
+      },
+      {
+        "question": "Why does the F8 Tributo have a slatted rear screen?",
+        "answer": "The louvres help hot air escape from the engine bay. The design also recalls the clear engine cover of the Ferrari F40."
+      },
+      {
+        "question": "What can I see from the driver’s seat?",
+        "answer": "A central rev counter sits directly ahead, with displays to either side. If you like to follow engine speed without looking down, look for the optional shift lights across the top of the steering wheel."
+      }
+    ],
+    "slug": "ferrari-f8",
+    "aliases": ["F8 Tributo", "F8 Spider"]
+  },
+  {
+    "make": "Ford",
+    "model": "Ranger",
+    "intro": "A Ranger can take a crew to site on Friday and a pair of kayaks to the coast on Saturday. Cab style and load bed equipment make all the difference to how you use it.",
+    "checks": [
+      {
+        "question": "Which Ranger cab suits my week?",
+        "answer": "The Double Cab gives passengers their own rear doors and a second row of seats. A Single Cab devotes more of the truck’s length to the load bed, while the Super Cab adds useful space behind the front seats."
+      },
+      {
+        "variant": "MS-RT",
+        "question": "Which details give the Ranger its motorsport look?",
+        "answer": "On the version developed with Ford’s motorsport styling partner, wider bodywork gives the Ranger a distinctive stance. Recent examples carry the theme into the cabin with blue stitching, bolstered seats and a centre marker on the steering wheel."
+      },
+      {
+        "question": "Which load cover works best for weekend trips?",
+        "answer": "A roller shutter retracts to leave the bed open for tall items. A canopy gives you enclosed space above the bed rails, particularly useful for camping kit. Selected Rangers offer a powered shutter you can operate from the key fob."
+      },
+      {
+        "question": "How can I carry a canoe or long ladder?",
+        "answer": "Ford’s optional Flexible Rack System combines a folding cab roof rack with a sliding hoop over the bed. On equipped Rangers, you can adjust the distance between the supports to suit different lengths of gear."
+      }
+    ],
+    "slug": "ford-ranger"
+  },
+  {
+    "make": "Jaguar",
+    "model": "F-PACE",
+    "intro": "A long bonnet and a tapering roofline give Jaguar’s family SUV a distinctive profile. Inside, the choice of roof, seats and trim can give two examples quite different personalities.",
+    "checks": [
+      {
+        "question": "Which options make the biggest difference on a long drive?",
+        "answer": "An optional panoramic roof brings daylight right back to the rear seats, a lovely touch for passengers. For the driver, the sculpted bolsters of Jaguar’s available Performance Seats give extra support on winding roads."
+      },
+      {
+        "question": "Why does Jaguar quote both dry and wet figures for boot space?",
+        "answer": "Jaguar publishes two measures of boot space. The dry figure uses solid blocks, making it a useful guide for suitcases. The wet figure includes every little recess. Compare the same measure across the versions on your shortlist."
+      },
+      {
+        "variant": "MHEV",
+        "question": "Do I need to plug in a Jaguar mild hybrid?",
+        "answer": "No. The mild hybrid recovers energy as you slow down and uses it to help the engine when you accelerate. You fill up as usual, which makes the MHEV a natural choice for drivers who park on the street."
+      }
+    ],
+    "slug": "jaguar-f-pace"
+  },
+  {
+    "make": "Jeep",
+    "model": "Wrangler",
+    "intro": "The Wrangler gives you a choice of how much sky to let in. Its roof options are as much a part of the driving experience as the upright windscreen and view along the bonnet.",
+    "checks": [
+      {
+        "question": "Which Wrangler roof suits driving in the open air?",
+        "answer": "With a modular hardtop, you can lift out the front panels to let the sun in above the front seats. A folding soft top opens up more of the cabin. An optional electric roof slides back at the touch of a button."
+      },
+      {
+        "variant": "Sahara",
+        "question": "What makes the Wrangler Sahara a good touring choice?",
+        "answer": "The Sahara combines the Wrangler’s high driving position with a focus on cabin comfort. On versions with heated front seats and a heated steering wheel, a crisp morning can be a lovely time to take the front roof panels off."
+      },
+      {
+        "question": "What is the appeal of the shorter Wrangler?",
+        "answer": "The Wrangler with two doors has a short wheelbase that makes it particularly manoeuvrable on twisting lanes. Choosing four doors gives rear passengers their own entrance and leaves more space for luggage on longer trips."
+      },
+      {
+        "question": "What does low range bring to a Wrangler?",
+        "answer": "Low range uses shorter gearing to give you fine control at walking pace on suitable trails. On a guided drive across uneven ground, that frees you to concentrate on placing the wheels precisely."
+      }
+    ],
+    "slug": "jeep-wrangler"
+  },
+  {
+    "make": "Lamborghini",
+    "model": "Aventador",
+    "intro": "The Aventador’s first design decision sits just behind the seats. Lamborghini mounted its V12 lengthways in the middle of the car and built the cabin around a structure made of carbon fibre.",
+    "checks": [
+      {
+        "question": "What makes the Lamborghini Aventador’s V12 distinctive?",
+        "answer": "The original Aventador’s naturally aspirated V12 has a capacity of 6.5 litres. With twelve cylinders firing in quick succession, the deep note you hear at low revs builds into a much higher, sharper sound as the engine gathers speed."
+      },
+      {
+        "variant": "Roadster",
+        "question": "How does the Lamborghini Aventador Roadster roof work?",
+        "answer": "Two panels made of carbon fibre form the hardtop of the original Aventador Roadster. You lift the panels out by hand, opening the cabin above both seats and bringing the sound of the V12 even closer."
+      },
+      {
+        "question": "Why does Lamborghini use carbon fibre for the Aventador’s monocoque?",
+        "answer": "It’s the central shell around the driver and passenger. In the Aventador, the floor, sides and roof structure of the Coupé work together to give the suspension a stiff, lightweight base."
+      },
+      {
+        "question": "What gives the Aventador cockpit its aircraft feel?",
+        "answer": "The centre console rises steeply towards the dashboard. A digital display sits straight ahead of the driver and a second screen sits in the middle, so the main instruments and the cabin controls each have their own space."
+      }
+    ],
+    "slug": "lamborghini-aventador"
+  },
+  {
+    "make": "Lamborghini",
+    "model": "Huracán",
+    "intro": "The Huracán puts a naturally aspirated V10 just behind two seats. Choosing between the Coupé and Spyder changes how much of that engine you hear on a favourite stretch of road.",
+    "checks": [
+      {
+        "question": "What engine does the original Lamborghini Huracán use?",
+        "answer": "The V10 in the first Huracán Coupé displaces 5.2 litres and produces 610 CV, the Italian measure of metric horsepower. It sends power to all four wheels and builds to a distinctive high note as the revs rise."
+      },
+      {
+        "variant": "Spyder",
+        "question": "What changes when you choose a Huracán Spyder?",
+        "answer": "The original Spyder pairs a folding fabric roof with the same V10 as the Coupé. Both engines displace 5.2 litres. With the roof down, you can hear each change in the engine note as you work through the gears."
+      },
+      {
+        "question": "What does LDF mean on a Huracán?",
+        "answer": "LDF stands for Lamborghini Doppia Frizione. The original Huracán’s gearbox uses two clutches and has seven forward gears. It can preselect the next gear while you accelerate in the current one, keeping the pause between gears brief."
+      },
+      {
+        "question": "Which design details define the Huracán Coupé?",
+        "answer": "Look at the Y shapes in the headlights, then follow the hexagonal forms across the air intakes and into the cabin. They repeat a simple theme from the nose of the car to the switches within reach of the driver."
+      }
+    ],
+    "slug": "lamborghini-huracan"
+  },
+  {
+    "make": "Lamborghini",
+    "model": "Urus",
+    "intro": "Start with the way you will use the Urus during the week. For a short commute the SE can travel on electric power, while the Performante takes a more sporting approach to the chassis.",
+    "checks": [
+      {
+        "question": "How many people can travel in a Lamborghini Urus?",
+        "answer": "The Urus has been offered with a rear bench for three or a pair of individual rear seats. Check the rear cabin photographs and the build specification for the exact car."
+      },
+      {
+        "variant": "SE",
+        "question": "Can an Urus SE drive on electricity alone?",
+        "answer": "Yes. The SE combines a V8 with an electric motor and a battery that you can charge from an external supply. The distance available in electric mode depends on the charge, conditions and driving style."
+      },
+      {
+        "variant": "Performante",
+        "question": "How does the Performante differ from the Urus S?",
+        "answer": "The Performante uses steel springs and sits lower, while the Urus S has air suspension with adjustable ride height. A drive on a familiar road helps put that difference in context."
+      },
+      {
+        "question": "Which details matter for a London parking space?",
+        "answer": "Measure the entrance as well as the bay, including the turn into it. Try the camera views on the car and check how much space the raised tailgate needs."
+      }
+    ],
+    "slug": "lamborghini-urus",
+    "aliases": ["Urus S", "Urus SE", "Urus Performante"]
+  },
+  {
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "intro": "The Range Rover Sport pairs a commanding driving position with an unusually broad choice of chassis technology. The details come into their own on a winding road or a tight turn into a city street.",
+    "checks": [
+      {
+        "question": "How does air suspension change the Range Rover Sport experience?",
+        "answer": "With air suspension, the Sport can adjust its ride height to suit the terrain. Access height brings the cabin closer to the pavement as you step aboard. A raised setting gives you extra clearance over uneven ground."
+      },
+      {
+        "question": "Where does steering with all four wheels make a difference?",
+        "answer": "On equipped models, the rear wheels can turn in the opposite direction to the front wheels at low speeds. That tightens the turning circle, a welcome advantage on the winding ramps of a city car park."
+      },
+      {
+        "variant": "Autobiography",
+        "question": "Which Range Rover Sport Autobiography features suit long journeys?",
+        "answer": "Seat adjustment and cabin materials are highlights of the Autobiography. For regular motorway trips, look for front seats with a massage function. On versions with four climate zones, the two outer rear passengers can each choose their own temperature."
+      },
+      {
+        "question": "When does it make sense to choose a Sport you can plug in?",
+        "answer": "A regular charging spot at home or work makes short electric journeys easy to fit into the week. For a longer drive, the petrol engine and electric motor can work together, with the car managing the handover."
+      }
+    ],
+    "slug": "land-rover-range-rover-sport"
+  },
+  {
+    "make": "McLaren",
+    "model": "570S",
+    "intro": "The 570S puts the driver low in a carbon fibre structure. Open a door and take a moment to see how the sill curves down where you step into the cabin.",
+    "checks": [
+      {
+        "question": "What engine powers the 570S?",
+        "answer": "McLaren fits a 3.8 litre V8 with two turbochargers behind the cabin. Power goes to the rear wheels through a gearbox with seven forward gears."
+      },
+      {
+        "variant": "Spider",
+        "question": "Does the 570S Spider have a hardtop?",
+        "answer": "Yes. The roof folds into a compartment behind the seats. A separate rear window lets you change the airflow through the cabin with the roof down."
+      },
+      {
+        "question": "How does a 570GT differ from a 570S Coupé?",
+        "answer": "The 570GT has a glass hatch that opens to the side and gives access to a luggage shelf behind the seats. The 570S Coupé has a different rear deck. Both have luggage space in the nose."
+      },
+      {
+        "question": "What should I measure before parking a 570S at home?",
+        "answer": "The doors move outwards and upwards. Check the height beneath the garage door when open and the space alongside the car where you will step out."
+      }
+    ],
+    "slug": "mclaren-570s",
+    "aliases": ["570S Spider"]
+  },
+  {
+    "make": "McLaren",
+    "model": "720S",
+    "intro": "McLaren gave the 720S a glassy cabin and doors that double as air intakes. There’s as much to discover from the driver’s seat as there is in the shape of the car.",
+    "checks": [
+      {
+        "question": "How does the McLaren 720S balance ride comfort and handling?",
+        "answer": "McLaren’s Proactive Chassis Control II uses hydraulically linked dampers to control body movement. It lets the wheels follow an uneven road while keeping the body composed as you turn into a bend."
+      },
+      {
+        "variant": "Spider",
+        "question": "How quickly does the McLaren 720S Spider roof open?",
+        "answer": "You can open or close the electric hardtop in 11 seconds at speeds of up to 31 mph. The Spider shares the Coupé’s V8. It displaces four litres and uses two turbochargers to produce 720 PS."
+      },
+      {
+        "question": "Why do the doors on the 720S have two layers?",
+        "answer": "Air passes between the two skins of each door on its way to the radiators. That leaves the sides of the 720S remarkably smooth. You can see the channel particularly clearly with the doors raised."
+      },
+      {
+        "question": "Which McLaren 720S would suit a touring holiday?",
+        "answer": "The Coupé keeps a fixed roof and gives you a panoramic view through its slim pillars. The Spider lets you drive with the roof down and adds glazed panels behind the seats that help you see over your shoulder."
+      }
+    ],
+    "slug": "mclaren-720s",
+    "aliases": ["720S Spider"]
+  },
+  {
+    "make": "McLaren",
+    "model": "765LT",
+    "intro": "For the 765LT, McLaren took the 720S formula and changed the gearing, suspension and aerodynamics. Those choices tell you more about the Longtail’s character than its power figure alone.",
+    "checks": [
+      {
+        "question": "What is the difference between the McLaren 765LT and 720S?",
+        "answer": "The 765LT Coupé weighs 80 kg less than the 720S Coupé by the same DIN measure. Shorter gearing sharpens throttle response. The V8, with a capacity of 4.0 litres and two turbochargers, produces 765 PS, up from 720 PS."
+      },
+      {
+        "variant": "Spider",
+        "question": "Can you hear the 765LT Spider’s exhaust with the roof up?",
+        "answer": "Yes. The roof is made of carbon fibre and stays in place as you lower the electric rear window. It’s a way to enjoy the sound of the V8 through the four outlets of its titanium exhaust on a cool day."
+      },
+      {
+        "question": "What does LT stand for on a McLaren?",
+        "answer": "LT stands for Longtail. On the 765LT you can see that approach in the extended rear wing. It moves as you drive, helping to manage the airflow over the tail and acting as an airbrake under heavy braking."
+      },
+      {
+        "question": "How many 765LT Coupés and Spiders did McLaren offer?",
+        "answer": "McLaren announced a limit of 765 customer cars for the Coupé and a separate run of up to 765 for the Spider. Each body style has its own allocation."
+      }
+    ],
+    "slug": "mclaren-765lt",
+    "aliases": ["765LT Spider"]
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "AMG GT",
+    "intro": "A low seat and a long view over the bonnet set the tone in the AMG GT Coupé. The choice between generations is as much about how you travel as how much power you want.",
+    "checks": [
+      {
+        "question": "How many seats does an AMG GT have?",
+        "answer": "The original GT Coupé has two seats. Selected versions of the second generation offer a 2+2 layout with folding rear backrests for extra luggage space. The separate Coupé with four doors gives rear passengers their own entrance."
+      },
+      {
+        "variant": "AMG GT S",
+        "question": "What makes the original AMG GT S distinctive?",
+        "answer": "The V8 up front displaces 4.0 litres and has twin turbochargers. The gearbox and its two clutches sit at the rear, helping to balance weight between the axles. Sitting close to the rear wheels gives the driver a distinctive feel through bends."
+      },
+      {
+        "question": "How can I tailor the ride for a weekend away?",
+        "answer": "On versions with adjustable AMG RIDE CONTROL suspension, the damper settings let you choose how closely the car follows the road. A supple setting suits a long drive through the countryside, with firmer responses available for smoother, flowing roads."
+      },
+      {
+        "question": "Which luggage works well in the GT Coupé?",
+        "answer": "The large rear hatch gives you access to the full width of the luggage area. A pair of soft weekend bags makes particularly good use of the space beneath the sloping rear glass."
+      }
+    ],
+    "slug": "mercedes-benz-amg-gt"
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "C-Class",
+    "intro": "The choice of body style sets the tone for the journey. The Coupé makes an occasion of a weekend drive with its two doors and sweeping roofline, while the Estate brings the family and all their kit along too.",
+    "checks": [
+      {
+        "question": "How does AMG Line differ from an AMG performance model?",
+        "answer": "AMG Line brings sporting design details such as distinctive wheels and body styling. A performance model such as the C 43 also has a powertrain and chassis developed by AMG."
+      },
+      {
+        "question": "What does 4MATIC bring to the drive?",
+        "answer": "The 4MATIC system can send power to all four wheels. That gives you useful traction when pulling away on a wet incline or accelerating out of a bend. The balance of power between the axles varies by version."
+      },
+      {
+        "variant": "C 43",
+        "question": "What is the appeal of the C 43 Coupé?",
+        "answer": "The C 43 Coupé has a V6 with twin turbochargers and a 4MATIC system that favours the rear wheels. The engine’s sound and the way it builds speed through the gears are part of the pleasure on a sweeping stretch of open road."
+      },
+      {
+        "question": "Which options make sharing the driving easier?",
+        "answer": "On cars with the memory package, each driver can save a preferred seating position. Depending on specification, the mirrors and steering column move into place too, especially useful when two drivers of different heights share the car."
+      }
+    ],
+    "slug": "mercedes-benz-c-class"
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "CLA",
+    "intro": "The CLA Coupé tucks four doors beneath a sweeping roofline. The Shooting Brake carries that line further back, adding the broad tailgate of an estate for a different sort of weekend.",
+    "checks": [
+      {
+        "question": "Does the CLA Coupé have four doors?",
+        "answer": "Yes. The CLA Coupé gives rear passengers their own doors, with frameless side windows helping to create the sleek profile. It is an appealing combination for anyone who regularly takes friends or family along."
+      },
+      {
+        "question": "When would I choose the CLA Shooting Brake?",
+        "answer": "The Shooting Brake’s roof extends further over the luggage area and the rear glass lifts with the tailgate. That wide opening is particularly useful for loading a pushchair, golf trolley or a dog crate."
+      },
+      {
+        "question": "What sort of driving suits the CLA 220 d?",
+        "answer": "The 220 d’s diesel engine delivers strong pulling power low in the rev range. That makes it a natural choice for regular motorway journeys, with relaxed progress up long inclines and easy acceleration when joining faster traffic."
+      },
+      {
+        "variant": "Night Edition",
+        "question": "What does Night Edition add to the CLA?",
+        "answer": "Night Edition brings dark exterior accents to the CLA. Depending on the model year, these can include black mirror caps, window surrounds and wheel details. A light paint colour brings out the contrast, while darker finishes give a more subtle effect."
+      }
+    ],
+    "slug": "mercedes-benz-cla"
+  },
+  {
+    "make": "Porsche",
+    "model": "718",
+    "intro": "In the Porsche 718, the engine sits just behind the two seats. You hear it over your shoulder and feel the benefit of that central position as one bend leads into the next.",
+    "checks": [
+      {
+        "question": "How does a 718 Cayman compare with a 718 Boxster?",
+        "answer": "Both cars carry their engine just behind the seats. The Cayman has a fixed roof and a broad rear hatch. The Boxster lets you lower the roof and hear the engine more clearly as you accelerate."
+      },
+      {
+        "question": "Should I choose four or six cylinders in a Porsche 718?",
+        "answer": "The turbocharged engines with four cylinders pull strongly from low revs, so you can often stay in a higher gear. The naturally aspirated six in the GTS 4.0 rewards a downshift with a rising, more musical note."
+      },
+      {
+        "question": "Where does the Porsche 718 name come from?",
+        "answer": "Porsche raced lightweight 718s in the 1950s and 1960s. Their engines sat between the axles, a design choice you can still feel in the way today’s Cayman and Boxster change direction."
+      }
+    ],
+    "slug": "porsche-718"
+  },
+  {
+    "make": "Porsche",
+    "model": "911",
+    "generation": "991",
+    "intro": "The 991 brought the classic Targa bar back to the 911. It also gave Carrera buyers a choice between two quite different engine characters across the life of the generation.",
+    "checks": [
+      {
+        "question": "How do the 991.1 and 991.2 Carrera differ?",
+        "answer": "The original 991 Carrera and Carrera S used naturally aspirated engines that reward you for climbing through the revs. With the 991.2, Porsche switched both to a flat six with two turbochargers. You feel the extra pull at low revs."
+      },
+      {
+        "variant": "Targa 4S",
+        "question": "What makes the Porsche 911 (991) Targa 4S special?",
+        "answer": "Press a button and the roof panel folds away behind the rear seats. The broad Targa bar and curved rear glass give the 991 its unmistakable profile. The Targa 4S sends power to all four wheels."
+      },
+      {
+        "variant": "Targa",
+        "question": "How does a 991 Targa differ from a Cabriolet?",
+        "answer": "The Targa opens the section directly above the front seats. Once the roof is stowed, the curved rear glass and broad Targa bar frame the cabin. The Cabriolet folds its soft top right back, giving passengers a wider view of the sky."
+      },
+      {
+        "variant": "GT3 Touring",
+        "question": "What distinguishes the 991 GT3 Touring?",
+        "answer": "Porsche gave the 991 GT3 Touring a manual gearbox with six speeds and a retractable rear spoiler. Its naturally aspirated flat six has a capacity of four litres and rewards drivers who enjoy choosing exactly when to change up."
+      },
+      {
+        "question": "How does the 991 compare with the 992?",
+        "answer": "In the 991 you look across a row of five instrument housings with a screen in one of them. The first 992 models place a central analogue rev counter between two digital displays. Try the controls in both cabins and compare the same Carrera version where possible."
+      }
+    ],
+    "slug": "porsche-911-991"
+  },
+  {
+    "make": "Porsche",
+    "model": "911",
+    "generation": "992",
+    "intro": "A light bar runs across the tail of the 992, linking its broad rear arches. Behind the wheel, the Carrera, Targa and GT3 each have a character of their own.",
+    "checks": [
+      {
+        "question": "What does 992 mean on a Porsche 911?",
+        "answer": "992 is Porsche’s designation for the eighth generation of the 911. Carrera, Targa and GT3 identify different versions within that generation. The 992 followed the 991, so the generation code helps narrow a search to a particular era of 911."
+      },
+      {
+        "variant": "Carrera",
+        "question": "What is the Porsche 911 (992) Carrera like to drive?",
+        "answer": "The original 992 Carrera pulls strongly from low revs thanks to its two turbochargers. The PDK gearbox shifts smoothly through eight gears on a long run. On a winding road, the paddles let you choose the moment to change down."
+      },
+      {
+        "variant": "Targa",
+        "question": "What makes the 992 Targa different from the Coupé?",
+        "answer": "The Targa has a powered roof panel above the front seats. Once it’s stowed, the broad bar and curved rear glass frame the cabin. The Coupé keeps a fixed roof with a continuous sweep from windscreen to tail."
+      },
+      {
+        "variant": "GT3 Touring",
+        "question": "What does the Touring package bring to a 992 GT3?",
+        "answer": "An extending spoiler gives the Touring a clean rear profile. For the 992 GT3 Touring, Porsche offered a manual gearbox with six speeds or a PDK gearbox with seven. Both share the same naturally aspirated engine."
+      }
+    ],
+    "slug": "porsche-911-992"
+  },
+  {
+    "make": "Porsche",
+    "model": "Cayenne",
+    "intro": "A family trip with a full boot and a quiet drive home on a favourite country road bring out two sides of the Cayenne. Porsche gives you several ways to tailor the balance between them.",
+    "checks": [
+      {
+        "question": "What does Porsche Active Suspension Management do on a Cayenne?",
+        "answer": "Porsche Active Suspension Management, or PASM, continually adjusts the dampers to suit the road and your driving. On versions with adaptive air suspension, you can also vary the ride height, useful when moving from tarmac to a country track."
+      },
+      {
+        "variant": "E-Hybrid",
+        "question": "What is a Porsche Cayenne hybrid like to drive every day?",
+        "answer": "Charge the Cayenne at home and you can cover shorter local trips quietly on electric power. On longer drives the petrol engine and electric motor can work together, with the motor adding an immediate response as you accelerate."
+      },
+      {
+        "question": "Should I choose the Cayenne SUV or the Cayenne Coupé?",
+        "answer": "The SUV’s upright tail leaves useful height for bulky luggage. The Coupé’s roof sweeps down towards the rear arches, making the car look lower and wider. The difference is easiest to see when the two are parked side by side."
+      }
+    ],
+    "slug": "porsche-cayenne"
+  },
+  {
+    "make": "Porsche",
+    "model": "Macan",
+    "intro": "Macan badges have appeared on both petrol and electric cars. Look at the generation and power source together before comparing an S, GTS or Turbo.",
+    "checks": [
+      {
+        "question": "Does a Macan Turbo always have a petrol engine?",
+        "answer": "No. Porsche also uses Turbo as a performance designation on the electric Macan. The fuel or power source on the individual advert tells you which version you are looking at."
+      },
+      {
+        "question": "Where can I put charging cables in an electric Macan?",
+        "answer": "The electric Macan has a storage compartment beneath the bonnet as well as a rear boot. Stowing cables at the front leaves them accessible when the boot is full."
+      },
+      {
+        "question": "Is every electric Macan driven by all four wheels?",
+        "answer": "Porsche offers a rear driven electric Macan as well as versions with an electric motor on each axle. The Macan 4 is one of the models with all wheel drive."
+      },
+      {
+        "question": "Which wheel size should I choose for a Macan?",
+        "answer": "Compare the wheel and tyre combination on a familiar stretch of road. A smaller wheel with more tyre sidewall can make a useful difference to comfort on uneven surfaces."
+      }
+    ],
+    "slug": "porsche-macan"
+  }
+]

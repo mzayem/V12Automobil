@@ -1,15 +1,25 @@
+import { cache, Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Mail, Phone } from "lucide-react";
 import { getStock } from "@/actions/get-stock";
+import { engineLabel } from "@/lib/engine-label";
+import { stockIdentity, stockTitle } from "@/lib/stock-title";
+import { advertGuide } from "@/lib/buyers-guides";
+import { pageMetadata } from "@/lib/page-metadata";
+import BuyerAdvice from "@/components/inventory/BuyerAdvice";
 import VehicleGallery from "@/components/inventory/VehicleGallery";
 import ShareButton from "@/components/inventory/ShareButton";
 import EnquireDialog from "@/components/inventory/EnquireDialog";
 import RepresentativeExample from "@/components/inventory/RepresentativeExample";
 import FinanceCalculator from "@/components/finance/FinanceCalculator";
-import { promotedQuote, getVehicleFinance } from "@/lib/codeweavers";
+import {
+  getPromotedQuotes,
+  promotedQuote,
+  getVehicleFinance,
+} from "@/lib/codeweavers";
 import SpecAccordionGroup from "@/components/inventory/SpecAccordionGroup";
 import ListingComments from "@/components/inventory/ListingComments";
 import VehicleVideoButton from "@/components/inventory/VehicleVideoButton";
@@ -33,29 +43,30 @@ interface InventoryDetailParams {
   params: Promise<{ stockId: string }>;
 }
 
-async function loadStock(stockId: string) {
-  try {
-    const { data } = await getStock(stockId);
-    return data;
-  } catch (error) {
-    console.error(`Failed to load stock ${stockId}:`, error);
-    notFound();
-  }
-}
+// Share the current check between metadata and the page for this request only.
+// A provider outage must not turn a genuine advert into a permanent 404.
+const loadStock = cache(async (stockId: string) => {
+  const stock = await getStock(stockId);
+  if (!stock) notFound();
+  return stock.data;
+});
 
 export async function generateMetadata({
   params,
 }: InventoryDetailParams): Promise<Metadata> {
   const { stockId } = await params;
   const car = await loadStock(stockId);
-  const title = `${car.vehicle.manufacturer} ${car.vehicle.model} | V12 Automobil`;
 
-  return {
-    title,
-    description:
-      car.advertising.attention_grabber ||
-      `${car.vehicle.year} ${car.vehicle.manufacturer} ${car.vehicle.model} for sale at V12 Automobil.`,
-  };
+  return pageMetadata(
+    stockTitle(car.vehicle),
+    [
+      `${stockIdentity(car.vehicle).name} at V12 Automobil.`,
+      car.advertising.attention_grabber?.trim(),
+    ]
+      .filter(Boolean)
+      .join(" "),
+    `/inventory/${encodeURIComponent(car.id)}`,
+  );
 }
 
 function SpecRow({
@@ -76,33 +87,52 @@ function SpecRow({
   );
 }
 
+// Fetch related quotes alongside the main quote without delaying the advert.
+async function getLatestStock(currentId: string) {
+  try {
+    const stock = sortStock(await getAllStock(), "latest")
+      .filter((item) => item.id !== currentId)
+      .slice(0, 12);
+    if (!stock.length) return null;
+    return { stock, quotes: await getPromotedQuotes(stock) };
+  } catch {
+    console.warn("Related stock unavailable");
+    return null;
+  }
+}
+
+async function LatestStock({
+  data,
+}: {
+  data: ReturnType<typeof getLatestStock>;
+}) {
+  const carousel = await data;
+  if (!carousel) return null;
+  return (
+    <section className="mt-16 border-t border-white/10 pt-8">
+      <StockCarousel {...carousel} />
+    </section>
+  );
+}
+
 export default async function InventoryDetailPage({
   params,
 }: InventoryDetailParams) {
   const { stockId } = await params;
   const car = await loadStock(stockId);
-  const [allStock, finance] = await Promise.all([
-    getAllStock(),
-    getVehicleFinance(car),
-  ]);
-  const latestStock = sortStock(allStock, "latest").filter(
-    (item) => item.id !== car.id,
-  );
+  const latestStock = getLatestStock(car.id);
+  const finance = await getVehicleFinance(car);
   const headlineQuote = finance ? promotedQuote(finance.quotes) : null;
 
-  const { vehicle, prices, advertising, media, location, links } = car;
+  const { vehicle, prices, advertising, media, location } = car;
 
   const backgroundImage = pickImage(media.images, car.id);
 
-  const title = `${vehicle.manufacturer} ${vehicle.model}`;
-  const subtitle = [vehicle.trim].filter(Boolean).join(" · ");
+  const identity = stockIdentity(vehicle);
+  const title = identity.name;
+  const advice = advertGuide(identity, car.meta?.status);
 
-  const engineDisplay = [
-    vehicle.engine_size ? `${(vehicle.engine_size / 1000).toFixed(1)}L` : null,
-    vehicle.cylinders ? `V${vehicle.cylinders}` : null,
-  ]
-    .filter(Boolean)
-    .join(" ");
+  const engineDisplay = engineLabel(vehicle.engine_size, vehicle.cylinders);
 
   const optionItems = vehicle.specifications?.options?.items ?? [];
   const optionRows: (typeof optionItems)[number][][] = [];
@@ -112,6 +142,7 @@ export default async function InventoryDetailPage({
 
   const overviewSpecs: { label: string; value?: string | number | null }[] = [
     { label: "Colour", value: vehicle.colour },
+    { label: "Trim", value: vehicle.trim },
     { label: "Year", value: vehicle.year },
     {
       label: "Mileage",
@@ -138,13 +169,8 @@ export default async function InventoryDetailPage({
 
         <div className="mt-6">
           <VehicleGallery images={media.images} name={title}>
-            <FadeIn amount={0} y={20}>
-              {subtitle && (
-                <p className="font-serif text-sm uppercase tracking-[0.3em] text-muted">
-                  {subtitle}
-                </p>
-              )}
-              <h1 className="font-display mt-1 text-3xl text-bianco tracking-widest sm:text-4xl">
+            <div>
+              <h1 className="font-display text-3xl text-bianco tracking-wide text-balance wrap-anywhere sm:text-4xl">
                 {title}
               </h1>
 
@@ -165,15 +191,23 @@ export default async function InventoryDetailPage({
                 ))}
               </dl>
 
+              {advice && (
+                <a
+                  href="#buyers-guide"
+                  className="mt-5 inline-flex text-sm text-bianco underline decoration-rosso underline-offset-4 hover:decoration-bianco"
+                >
+                  {advice.guide.name} buyer’s guide
+                </a>
+              )}
               <div className="mt-6 flex flex-col gap-3">
                 <div className="flex gap-2 items-between">
                   <EnquireDialog stockListingId={car.id} className="flex-1" />
                   <ShareButton title={title} className="flex-1" />
                 </div>
                 <VehicleVideoButton videos={media.videos} name={title} />
-                {/* {links?.silent_salesman && (
+                {/* {car.links?.silent_salesman && (
                 <a
-                  href={links.silent_salesman}
+                  href={car.links.silent_salesman}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 font-serif text-sm text-muted transition-colors hover:text-rosso"
@@ -183,7 +217,7 @@ export default async function InventoryDetailPage({
                 </a>
               )} */}
               </div>
-            </FadeIn>
+            </div>
           </VehicleGallery>
         </div>
 
@@ -353,6 +387,8 @@ export default async function InventoryDetailPage({
           </section>
         ) : null}
 
+        {advice && <BuyerAdvice {...advice} />}
+
         {finance && (
           <section id="finance" className="mt-16 scroll-mt-32">
             <FadeIn>
@@ -409,9 +445,9 @@ export default async function InventoryDetailPage({
             </p>
           </FadeIn>
         </section>
-        <section className="mt-16 border-t border-white/10 pt-8">
-          <StockCarousel stock={latestStock.slice(0, 12)} />
-        </section>
+        <Suspense fallback={null}>
+          <LatestStock data={latestStock} />
+        </Suspense>
       </div>
       <CtaBand />
     </>

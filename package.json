@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "npm run lint:copy && eslint",
+    "test:stock": "node --experimental-strip-types --test scripts/stock.test.mjs",
+    "lint:copy": "node scripts/check-guide-copy.mjs",
     "fmt": "prettier --write '**/*.{js,jsx,ts,tsx,json}'",
     "fmt:check": "prettier --check '**/*.{js,jsx,ts,tsx,json}'"
   },

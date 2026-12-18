@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import FinanceHero from "@/components/car-finance/FinanceHero";
 import FinanceIntro from "@/components/car-finance/FinanceIntro";
 import BenefitsGrid from "@/components/car-finance/BenefitsGrid";
@@ -6,11 +6,11 @@ import ConsiderSplit from "@/components/car-finance/ConsiderSplit";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Hire Purchase | HP Car Finance | V12 Automobil",
-  description:
-    "Own your dream supercar with Hire Purchase Finance. V12 Automobil helps you get the best HP deals with affordable monthly payments from top finance providers.",
-};
+export const metadata = pageMetadata(
+  "Hire Purchase | HP Car Finance | V12 Automobil",
+  "Learn how Hire Purchase works, from your initial deposit and monthly payments to owning the car at the end of the agreement.",
+  "/car-finance/hire-purchase",
+);
 
 const BENEFITS = [
   {
@@ -50,7 +50,6 @@ export default function HirePurchasePage() {
   return (
     <>
       <FinanceHero
-        current="Hire Purchase (HP)"
         eyebrow="Car Finance"
         title="Hire Purchase (HP)"
         intro="At V12 Automobil, we give you access to flexible Hire Purchase (HP) options through top car finance providers. Explore a hassle-free way to own a performance car through HP car finance today."

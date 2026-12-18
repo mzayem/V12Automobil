@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import FinanceHero from "@/components/car-finance/FinanceHero";
 import FinanceIntro from "@/components/car-finance/FinanceIntro";
 import BenefitsGrid from "@/components/car-finance/BenefitsGrid";
@@ -6,11 +6,11 @@ import ConsiderSplit from "@/components/car-finance/ConsiderSplit";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Releasing Equity From Your Car | V12 Automobil",
-  description:
-    "Own a high-value car? You may be able to unlock cash for other ventures by releasing equity. Explore car equity release options with top finance providers.",
-};
+export const metadata = pageMetadata(
+  "Releasing Equity From Your Car | V12 Automobil",
+  "Considering releasing equity from your car? Explore how the process works and what to discuss with the V12 Automobil finance team.",
+  "/car-finance/releasing-equity",
+);
 
 const BENEFITS = [
   {
@@ -41,7 +41,6 @@ export default function ReleasingEquityPage() {
   return (
     <>
       <FinanceHero
-        current="Releasing Equity"
         eyebrow="Car Finance"
         title="Releasing Equity From Your Car"
         intro="At V12 Automobil, we can help you unlock funds from your high-value car, giving you the cash you need for other ventures. Our expert team work with top car finance providers to secure the best finance deals for you."

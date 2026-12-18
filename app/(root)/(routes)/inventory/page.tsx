@@ -1,4 +1,5 @@
-import type { Metadata } from "next";
+import Link from "next/link";
+import { pageMetadata } from "@/lib/page-metadata";
 import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import PageHeading from "@/components/ui/PageHeading";
@@ -31,28 +32,63 @@ import {
   parseListParam,
 } from "@/lib/inventory-filters";
 
-export const metadata: Metadata = {
-  title: "Inventory | V12 Automobil",
-};
+// Only the page number identifies a distinct unfiltered inventory page.
+// Never echo free text or tracking parameters into public metadata.
+function inventoryPageNumber(page?: string) {
+  const n = Number(page);
+  return Number.isSafeInteger(n) && n > 0 ? n : 1;
+}
+
+async function inventoryParams(
+  searchParams: PageProps<"/inventory">["searchParams"],
+) {
+  const params = await searchParams;
+  return Object.fromEntries(
+    Object.entries(params).map(([key, value]) => [
+      key,
+      Array.isArray(value) ? value[0] : value,
+    ]),
+  ) as Record<string, string | undefined>;
+}
+
+export async function generateMetadata({
+  searchParams,
+}: PageProps<"/inventory">) {
+  const params = await inventoryParams(searchParams);
+  const page = inventoryPageNumber(params.page);
+  const filtered = [
+    "q",
+    "make",
+    "model",
+    "body",
+    "colour",
+    "transmission",
+    "fuel",
+    "minPrice",
+    "maxPrice",
+    "sort",
+  ].some((key) => params[key]?.trim());
+
+  const path = page > 1 ? `/inventory?page=${page}` : "/inventory";
+  const title = "Prestige and Performance Cars for Sale";
+  const meta = pageMetadata(
+    `${title}${page > 1 ? ` | Page ${page}` : ""} | V12 Automobil`,
+    page > 1
+      ? `Browse page ${page} of the V12 Automobil collection. Compare mileage, specification and prices, then arrange a viewing in London.`
+      : "Browse prestige and performance cars for sale at V12 Automobil in London. Compare specifications, mileage and prices or arrange a viewing.",
+    path,
+  );
+  // A filtered page 3 may have nothing in common with the main page 3.
+  // Keep search combinations out of the index without blocking advert links.
+  return filtered
+    ? { ...meta, alternates: undefined, robots: { index: false, follow: true } }
+    : meta;
+}
 
 export default async function InventoryPage({
   searchParams,
-}: {
-  searchParams: Promise<{
-    page?: string;
-    sort?: string;
-    make?: string;
-    body?: string;
-    model?: string;
-    colour?: string;
-    transmission?: string;
-    fuel?: string;
-    q?: string;
-    minPrice?: string;
-    maxPrice?: string;
-  }>;
-}) {
-  const params = await searchParams;
+}: PageProps<"/inventory">) {
+  const params = await inventoryParams(searchParams);
   const cookieStore = await cookies();
 
   const filtersOpen =
@@ -102,7 +138,7 @@ export default async function InventoryPage({
 
   const total = sorted.length;
   const lastPage = Math.max(1, Math.ceil(total / perPage));
-  const requestedPage = Number(params.page) || 1;
+  const requestedPage = inventoryPageNumber(params.page);
 
   if (requestedPage > lastPage && total > 0) {
     const params2 = new URLSearchParams();
@@ -123,7 +159,7 @@ export default async function InventoryPage({
     <>
       <PageHeading
         eyebrow=""
-        title="Cars For Sale"
+        title={pageNo > 1 ? `Cars For Sale | Page ${pageNo}` : "Cars For Sale"}
         intro="Every car in our collection has been driven, assessed and approved before it earns its place on the grid."
       />
       <div className="mx-auto max-w-7xl px-6">
@@ -172,6 +208,14 @@ export default async function InventoryPage({
         lastPage={lastPage}
         searchParams={params}
       />
+      <nav aria-label="Model directory" className="mx-auto max-w-7xl px-6 py-8">
+        <Link
+          href="/models"
+          className="underline decoration-rosso underline-offset-4"
+        >
+          Browse by model and compare versions
+        </Link>
+      </nav>
       <CtaBand />
     </>
   );

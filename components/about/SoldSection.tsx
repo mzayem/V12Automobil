@@ -1,3 +1,4 @@
+import { engineLabel } from "@/lib/engine-label";
 import Image from "next/image";
 import { CarFront, Video } from "lucide-react";
 import type { AutotraderStockItem } from "@/public/autotrader-type";
@@ -27,14 +28,10 @@ export default function SoldSection({
         {stock.map((item) => {
           const image = item.media.images[0];
           const videoHref = item.media.video?.href;
-          const engineDisplay = [
-            item.vehicle.engineCapacityCC
-              ? `${(item.vehicle.engineCapacityCC / 1000).toFixed(1)}L`
-              : null,
-            item.vehicle.cylinders ? `V${item.vehicle.cylinders}` : null,
-          ]
-            .filter(Boolean)
-            .join(" ");
+          const engineDisplay = engineLabel(
+            item.vehicle.engineCapacityCC,
+            item.vehicle.cylinders,
+          );
 
           return (
             <div
