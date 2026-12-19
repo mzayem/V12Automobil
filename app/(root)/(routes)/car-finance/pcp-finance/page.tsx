@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import FinanceHero from "@/components/car-finance/FinanceHero";
 import FinanceIntro from "@/components/car-finance/FinanceIntro";
 import BenefitsGrid from "@/components/car-finance/BenefitsGrid";
@@ -6,11 +6,11 @@ import ConsiderSplit from "@/components/car-finance/ConsiderSplit";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Personal Contract Purchase | PCP Car Finance | V12 Automobil",
-  description:
-    "V12 Automobil can assist you in securing your dream supercar through Personal Contract Purchase. PCP finance offers low monthly payments and flexible terms.",
-};
+export const metadata = pageMetadata(
+  "Personal Contract Purchase | PCP Car Finance | V12 Automobil",
+  "Explore Personal Contract Purchase with V12 Automobil. Compare your options for returning, changing or keeping the car at the end of the agreement.",
+  "/car-finance/pcp-finance",
+);
 
 const BENEFITS = [
   {
@@ -52,9 +52,8 @@ export default function PcpFinancePage() {
   return (
     <>
       <FinanceHero
-        current="Personal Contract Purchase (PCP)"
         eyebrow="Car Finance"
-        title="PCP Finance"
+        title="Personal Contract Purchase (PCP)"
         intro="At V12 Automobil, we give you access to flexible Personal Contract Purchase (PCP) options through top car finance providers. Discover a hassle-free way to own a prestige car through PCP car finance today."
         heroLabel="Image placeholder Range Rover"
         imageSrc="/images/pcp-page.png"

@@ -2,7 +2,7 @@ import { WhatsAppIcon } from "@/components/icons/SocialIcons";
 import { CONTACT } from "@/lib/data";
 
 const DEFAULT_MESSAGE =
-  "Hi, I'm interested in one of your cars — could you help me with more information?";
+  "Hello, I am interested in one of your cars. Could you tell me more about it?";
 
 export default function WhatsAppFloatButton() {
   const href = `https://wa.me/${CONTACT.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(DEFAULT_MESSAGE)}`;

@@ -1,12 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import PageHeading from "@/components/ui/PageHeading";
 import TabStrip from "@/components/about/TabStrip";
 import WhyV12Section from "@/components/about/WhyV12Section";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Why V12 Automobil | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Why Buy a Prestige Car from V12 Automobil?",
+  "Find out how V12 Automobil selects its cars and supports you from your first enquiry to collection. Read what customers say about the team.",
+  "/why-v12-automobil",
+);
 
 export default function WhyV12AutomobilPage() {
   return (

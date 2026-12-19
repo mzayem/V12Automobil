@@ -14,12 +14,14 @@ import { getPromotedQuotes } from "@/lib/codeweavers";
 
 export default async function StockCarousel({
   stock,
+  quotes,
   showExample = false,
 }: {
   stock: DealerKitVehicle[];
+  quotes?: Awaited<ReturnType<typeof getPromotedQuotes>>;
   showExample?: boolean;
 }) {
-  const financeQuotes = await getPromotedQuotes(stock);
+  const financeQuotes = quotes ?? (await getPromotedQuotes(stock));
 
   return (
     <section className="mx-auto max-w-7xl px-6 md-pb-24">

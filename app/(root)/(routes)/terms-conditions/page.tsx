@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import PageHeading from "@/components/ui/PageHeading";
 import LegalProse, { LegalIntroNote } from "@/components/legal/LegalProse";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Terms and Conditions of Business | V12 Automobil",
+  "Read V12 Automobil’s terms for vehicle sales and work carried out for customers, including quotations, payment, delivery, cancellations and warranties.",
+  "/terms-conditions",
+);
 
 export default function TermsConditionsPage() {
   return (

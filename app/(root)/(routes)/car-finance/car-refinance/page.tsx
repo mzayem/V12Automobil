@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import FinanceHero from "@/components/car-finance/FinanceHero";
 import FinanceIntro from "@/components/car-finance/FinanceIntro";
 import BenefitsGrid from "@/components/car-finance/BenefitsGrid";
@@ -6,11 +6,11 @@ import ConsiderSplit from "@/components/car-finance/ConsiderSplit";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Refinance Your Car Loan | Refinancing | V12 Automobil",
-  description:
-    "Reduce monthly payments, avoid a lump sum balloon payment, or speed up ownership by refinancing your car. Explore refinance options with top finance providers.",
-};
+export const metadata = pageMetadata(
+  "Refinance Your Car Loan | Refinancing | V12 Automobil",
+  "Explore car refinancing with V12 Automobil. Consider how the term, interest and any outstanding final payment could affect your options.",
+  "/car-finance/car-refinance",
+);
 
 const BENEFITS = [
   {
@@ -42,7 +42,6 @@ export default function CarRefinancePage() {
   return (
     <>
       <FinanceHero
-        current="Car Refinance"
         eyebrow="Car Finance"
         title="Car Refinance"
         intro="At V12 Automobil, we can help you lower your monthly repayments or spread the cost of a balloon payment by refinancing your existing car loan. Our expert team work with the top car finance providers to get you the best refinancing deals."

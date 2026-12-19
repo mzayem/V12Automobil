@@ -5,6 +5,7 @@ const DEALER_ID = process.env.DEALERKIT_ID!;
 const TOKEN = process.env.DEALERKIT_TOKEN!;
 
 import { DealerKitVehicle, StockList } from "@/public/type";
+import { liveAdvertPath } from "@/lib/live-stock";
 
 interface StocksProps {
   pageNo?: number;
@@ -70,5 +71,15 @@ export async function getAllStock(): Promise<DealerKitVehicle[]> {
     page++;
   }
 
-  return all;
+  // Filter before sorting, building facets, paginating or requesting quotes.
+  const seen = new Set<string>();
+  const available = all.filter(({ id, meta }) => {
+    if (!liveAdvertPath(id, meta?.status) || seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  });
+  if (all.length && !available.length) {
+    console.warn("No eligible DealerKit adverts. Check stock statuses.");
+  }
+  return available;
 }

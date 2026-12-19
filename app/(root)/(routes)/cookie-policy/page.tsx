@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import Link from "next/link";
 import PageHeading from "@/components/ui/PageHeading";
 import LegalProse, {
@@ -7,9 +7,11 @@ import LegalProse, {
   LegalContactCard,
 } from "@/components/legal/LegalProse";
 
-export const metadata: Metadata = {
-  title: "Cookie Policy | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Cookie Policy and Preferences | V12 Automobil",
+  "Find out which cookies V12 Automobil uses to run its website, measure visits and personalise adverts. Learn how to manage cookies in your browser.",
+  "/cookie-policy",
+);
 
 export default function CookiePolicyPage() {
   return (

@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "aston-martin-db11",
+    "intro": "Would you take the V12 coupé across Europe or choose a V8 Volante for the coast? The DB11 offers both experiences under one name.",
+    "compare": "For a touring car, start with the seat adjustment and the luggage you usually carry. In a Volante, try the driving position with the roof raised and lowered. On a coupé, compare the view over the long bonnet from each seat setting.",
+    "brief": "Specify V8 or V12, coupé or Volante and the leather and veneer combination you would like."
+  },
+  {
+    "slug": "aston-martin-dbs",
+    "intro": "The DBS name spans several eras of Aston Martin. Decide which shape caught your eye before comparing the cars on price.",
+    "compare": "An earlier DBS with a manual gearbox offers a very different way to enjoy a V12 from a DBS Superleggera Volante. Compare the controls, the seating layout and how you plan to use the rear of the cabin on longer trips.",
+    "brief": "Include the generation, gearbox, roof style and any preferred carbon finish."
+  },
+  {
+    "slug": "audi-q7",
+    "intro": "For a Q7 that fits family life, start in the second row. The way you reach the rear seats can matter as much as the size of the boot.",
+    "compare": "Bring the seats and bags you usually travel with. Try the access to the back, then compare luggage space with the rear seats in use. Confirm the number of seats on the particular car, especially when comparing hybrid versions.",
+    "brief": "Give the required seat count, preferred engine and any towing or camera requirements."
+  },
+  {
+    "slug": "audi-q8",
+    "intro": "A Q8 search can lead from a relaxed motorway car to an RS Q8. Choose the engine first, then compare equipment such as the seats and parking cameras.",
+    "compare": "The roof slopes towards the tailgate. Check the height of the luggage you carry as well as the width of the boot. For regular city use, compare the view from the driving seat and the fitted camera system.",
+    "brief": "Tell us whether you want a Q8, SQ8 or RS Q8 and which comfort options are essential."
+  },
+  {
+    "slug": "audi-r8",
+    "intro": "An R8 search can span an early manual V8 and a later V10 Spyder. Start with the engine and gearbox combination you would most enjoy.",
+    "compare": "For the first generation, compare the gated manual with the automatic options offered across its life. Later V10 cars include both rear drive and quattro versions. Check the drive layout of the individual car.",
+    "brief": "Include generation, Coupé or Spyder, engine, gearbox and drive layout."
+  },
+  {
+    "slug": "bentley-continental-gt",
+    "intro": "The Continental GT is available in several generations with different powertrains. Choose the touring experience you want before settling on a trim.",
+    "compare": "Compare the V8 and W12 on earlier cars, or consider the charging routine of a recent hybrid. For long trips, try the seat adjustment, audio system and the space behind the driver with your own seat position set.",
+    "brief": "Share the generation, engine and any important veneer, leather or contrast stitching preferences."
+  },
+  {
+    "slug": "bmw-1-series",
+    "intro": "The compact 1 Series comes in quite different forms. An earlier M140i and a later 128ti put their power through different wheels.",
+    "compare": "If you enjoy the character of a straight six, start with the M140i. For a more recent front driven hatchback, compare a 128ti with the other versions you have shortlisted. Try the seats and rear access on the actual car.",
+    "brief": "Name the generation and engine, then add the gearbox and seat style you prefer."
+  },
+  {
+    "slug": "bmw-2-series",
+    "intro": "The 2 Series badge appears on several body shapes. A two door Coupé is a very different proposition from a Gran Coupé with rear doors.",
+    "compare": "Try getting into the back with the front seat set for your height. For a Coupé that will live in a narrow garage, check how far the longer doors need to open. On a Convertible, try packing the boot with the roof stowed.",
+    "brief": "Specify the body shape first, followed by the engine, trim and gearbox."
+  },
+  {
+    "slug": "bmw-m3",
+    "intro": "An M3 Touring and an M3 saloon can share a Competition badge. The difference becomes clear when you open the tailgate or try to load a bike.",
+    "compare": "Start with the generation. Compare a G80 saloon with a G81 Touring if luggage access matters, then consider rear drive or M xDrive where offered. Try the standard sports seats and the optional carbon seats before choosing.",
+    "brief": "Include the generation, body style, driven wheels and preferred seats. Mention any brake or exterior options."
+  },
+  {
+    "slug": "bmw-x3",
+    "intro": "The X3 balances a high seating position with a footprint that suits many London streets. A petrol M40i and a diesel M40d make different cases for the same journey.",
+    "compare": "Think about how often the car will do a short town trip or a long motorway run. On a viewing, try the rear bench with the front seat in your driving position and check how easily your bags clear the boot opening.",
+    "brief": "Share your usual mileage, engine preference and any need for a towbar or surround cameras."
+  },
+  {
+    "slug": "bmw-x4",
+    "intro": "The X4 brings a lower roofline to the BMW SUV range. Test the rear headroom and the space beneath the tailgate with the people and bags you carry.",
+    "compare": "For a choice between an X3 and X4, take the same luggage to both viewings. On an M40i or M40d, compare the wheel and suspension specification over a familiar road before deciding.",
+    "brief": "Include your preferred engine, wheel size, upholstery and any parking assistance you use."
+  },
+  {
+    "slug": "bmw-x5",
+    "intro": "Some X5s offer an extra row of seats. Others make room for a hybrid system. Choose the layout you need before narrowing the list by trim.",
+    "compare": "Check the seat count on the advert and try the split tailgate with your usual load. For regular long journeys compare the diesel options. If charging at home is practical, include the plug in hybrid in your search.",
+    "brief": "Tell us the seat count, fuel preference, towing needs and whether you want a particular comfort pack."
+  },
+  {
+    "slug": "ferrari-458",
+    "intro": "The 458 Italia pairs a fixed roof with a naturally aspirated V8. The Spider adds open air driving, while the Speciale puts more emphasis on circuit use.",
+    "compare": "Compare the seat shape, steering wheel controls and driving position in the cars you like. If sound is part of the appeal, try the Spider with the rear glass lowered before deciding which roof suits you.",
+    "brief": "Specify Italia, Spider or Speciale and list any preferences for seats, steering wheel lights, paint or interior trim."
+  },
+  {
+    "slug": "ferrari-488",
+    "intro": "A 488 GTB, Spider and Pista share the family name. Choose the body style and intended use before comparing paint and carbon options.",
+    "compare": "For a road car, test the view from the seat and the front lift if fitted. If a Pista is on your shortlist, compare its cabin materials and seat fit with the GTB. Ask for a factory specification to identify the original options.",
+    "brief": "Include version, seat size, lift preference and any required factory finish or stripe."
+  },
+  {
+    "slug": "ferrari-f8",
+    "intro": "The F8 Tributo is the fixed roof choice. The F8 Spider combines the turbocharged V8 with a folding hardtop for open road trips.",
+    "compare": "Try both roof styles from the driving seat. The Tributo has a distinctive louvred rear screen, while the Spider uses a different rear deck to accommodate the roof. Compare the view out and the parking equipment fitted.",
+    "brief": "Tell us your preferred roof, seat type, steering wheel specification and colour combination."
+  },
+  {
+    "slug": "ford-ranger",
+    "intro": "Ranger buyers often start with the look of a Wildtrak, Raptor or MS RT. The best starting point for a working pickup is what goes in the load bed.",
+    "compare": "Measure your equipment against the fitted bed cover and lining. If you tow, compare the plated limits and payload on each specific vehicle with the trailer and passengers you plan to carry.",
+    "brief": "Include cab style, load dimensions, towing requirements and any preferred bed accessories."
+  },
+  {
+    "slug": "jaguar-f-pace",
+    "intro": "This Jaguar SUV comes in touring specifications and as the distinctive V8 SVR. Your regular route is a useful way to narrow the choice.",
+    "compare": "Try a car on the wheel size you intend to buy. Compare the comfort of the seats on a longer drive and the ease of loading the boot. For a hybrid, check the space below the boot floor for cables.",
+    "brief": "Name the engine, trim, preferred wheel size and any equipment you need for family trips."
+  },
+  {
+    "slug": "jeep-wrangler",
+    "intro": "Start a Wrangler search with the number of doors and the type of roof. Those choices change how you use the car throughout the year.",
+    "compare": "Compare a Sahara with a Rubicon according to the surfaces you drive on. Check how the roof panels are removed and where you would store them. Allow enough space behind the car for the side opening tailgate.",
+    "brief": "Specify the roof, wheelbase, preferred trim and whether you want an original or modified example."
+  },
+  {
+    "slug": "lamborghini-aventador",
+    "intro": "The Aventador pairs a V12 with a distinctive door design. Choosing between the coupé and Roadster also changes how you prepare for a trip.",
+    "compare": "Try the doors in a space similar to your garage. On the Roadster, ask to see how the roof panels are lifted out and stored at the front, then decide how much room you need for soft bags.",
+    "brief": "Include the edition, roof choice, colour, seat type and any preferred carbon details."
+  },
+  {
+    "slug": "lamborghini-huracan",
+    "intro": "An open Spyder, a Tecnica and an STO offer very different ways to enjoy the Huracán V10. Think about the roads and occasions you have in mind.",
+    "compare": "For frequent road trips, compare seat shape and the fitted front lift system. If you prefer the roof down, check the driving position in a Spyder with the roof raised too. Ask which wheels receive power on the exact EVO you are considering.",
+    "brief": "Specify the edition, body style, preferred drive layout and any factory paint or interior options."
+  },
+  {
+    "slug": "lamborghini-urus",
+    "intro": "The Urus range takes in the Performante and the plug in hybrid SE. Both have a practical tailgate, but they suit different routines.",
+    "compare": "Compare the seating configuration and wheel specification of each car. If the SE is on your list, map a typical day around charging at home or work. For a Performante, try the ride on familiar town surfaces.",
+    "brief": "Mention the version, rear seat layout, exterior finish and daily route."
+  },
+  {
+    "slug": "land-rover-range-rover-sport",
+    "intro": "Range Rover Sport specifications run from an understated Autobiography to performance models such as the SVR. Compare cars from the same generation first.",
+    "compare": "Try the seat settings, cabin access height and parking cameras you will use each day. If you are considering a plug in hybrid, compare your normal journey with the charging routine you can manage at home.",
+    "brief": "Include model year, engine, desired seating layout and the interior colours you would accept."
+  },
+  {
+    "slug": "mclaren-570s",
+    "intro": "The 570S Coupé and Spider make different use of the space behind the seats. Think about the bags and equipment you take on a weekend away.",
+    "compare": "In a Spider, ask to see the roof cycle and where you can stow a bag with the roof up. In either version, compare the seat adjustment, front lift and reversing camera fitted to the car.",
+    "brief": "Tell us your roof preference, seats, preferred colours and how you plan to use the car."
+  },
+  {
+    "slug": "mclaren-720s",
+    "intro": "The 720S has a glazed cabin that opens up the view out. Choose between the Coupé and the retractable roof of the Spider before comparing options.",
+    "compare": "Try the doors with the headroom you have at home. Compare the seat shells, adjustment and visibility at junctions. In a Spider, ask for a demonstration of the rear window with the roof in place.",
+    "brief": "Include body style, seat choice, front lift preference and any special paint or carbon options."
+  },
+  {
+    "slug": "mclaren-765lt",
+    "intro": "A 765LT search often starts with a particular finish or seat. Decide how much of the Longtail experience you want in the open air.",
+    "compare": "Compare a Coupé with a Spider and decide whether the folding roof matters more to you than the fixed roof profile. Ask for the factory specification so you can distinguish a visible carbon finish from painted panels.",
+    "brief": "Share your preferred body style, seat size, harness requirements and factory specification."
+  },
+  {
+    "slug": "mercedes-benz-amg-gt",
+    "intro": "The AMG GT name covers the original sports car, its Roadster counterpart and a distinct four door model. Begin with the silhouette you want.",
+    "compare": "For the original two door car, try the low seating position and sightline down the bonnet. If you want room behind the front seats, confirm the exact seating layout on the later Coupé you are considering.",
+    "brief": "State the body style, generation and badge along with your preferred seat and brake options."
+  },
+  {
+    "slug": "mercedes-benz-c-class",
+    "intro": "A C Class can be a compact estate for long trips or a two door weekend car. Start with the body shape and then narrow the engine choice.",
+    "compare": "For a performance search, separate an AMG Line trim from a Mercedes AMG model such as a C 43. Compare the actual equipment listed for each car, as the content of Premium packs changes between years.",
+    "brief": "Give us the body style, engine badge and individual features you want from a pack."
+  },
+  {
+    "slug": "mercedes-benz-cla",
+    "intro": "The CLA Coupé and Shooting Brake share a distinctive profile. Their different boot openings are worth comparing if you regularly carry larger items.",
+    "compare": "Try the rear doors and headroom with your usual passengers. Compare a CLA 220 with the AMG models on your normal roads, then check the equipment list for the lighting and audio options you prefer.",
+    "brief": "Include the body style, engine and any specific Night Edition or Premium equipment."
+  },
+  {
+    "slug": "porsche-718",
+    "intro": "The mid mounted engine is central to the 718. The choice between a Cayman and a Boxster changes the sound, the roof and how you pack for a weekend.",
+    "compare": "A Cayman has a fixed roof and rear hatch. A Boxster lets you drive in the open. Compare the engine as well as the badge, particularly on GTS models where the 4.0 has a different character from the earlier turbo version.",
+    "brief": "Specify Cayman or Boxster, the engine, manual or PDK and the seat design you prefer."
+  },
+  {
+    "slug": "porsche-911",
+    "intro": "Start with the 991 or 992 generation, then choose a Carrera, Targa, Cabriolet or a specialist GT model. The generation and the version tell you different things about a 911.",
+    "compare": "The 991 has a more traditional instrument layout with five instrument housings. The 992 places digital displays either side of the central rev counter on early cars. Sit in both and compare the driving position, controls and view over the front wings.",
+    "brief": "Include the generation, body style, gearbox and any options you value, such as front axle lift or a particular sports seat."
+  },
+  {
+    "slug": "porsche-cayenne",
+    "intro": "The Cayenne SUV and Coupé offer different rear profiles. Compare the rear seat layout and boot height before choosing an S, GTS or hybrid.",
+    "compare": "For the Coupé, check the number of rear seats and the height available beneath the sloping glass. For a hybrid, ask to see the charging equipment and consider where you will usually plug in.",
+    "brief": "Include the body shape, engine, rear seat layout and any towing or suspension preferences."
+  },
+  {
+    "slug": "porsche-macan",
+    "intro": "The Macan name now spans combustion and electric models. Start with the way you plan to power the car before choosing an S, GTS or Turbo badge.",
+    "compare": "For an electric Macan, think about where you would charge on a typical week and on longer trips. For a petrol example, compare the engine and suspension fitted to that model year. Try the rear seats and boot in both generations.",
+    "brief": "Tell us the power source, badge and any particular requirements for wheels, seats or parking assistance."
+  }
+]

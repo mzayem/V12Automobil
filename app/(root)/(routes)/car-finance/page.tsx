@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import PageHeading from "@/components/ui/PageHeading";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Car Finance | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Prestige and Performance Car Finance | V12 Automobil",
+  "Compare hire purchase, PCP and lease purchase for prestige and performance cars. Explore refinancing and equity release with V12 Automobil.",
+  "/car-finance",
+);
 
 export default function CarFinancePage() {
   return (

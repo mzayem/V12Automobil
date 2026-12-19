@@ -1,13 +1,15 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import PageHeading from "@/components/ui/PageHeading";
 import StatsSection from "@/components/home/StatsSection";
 import TeamSection from "@/components/about/TeamSection";
 import TabStrip from "@/components/about/TabStrip";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Meet the Team | V12 Automobil",
-};
+export const metadata = pageMetadata(
+  "Meet Our London Dealership Team | V12 Automobil",
+  "Meet founder Josh Apps and Head of Operations Georgi Vasilev. Read about their experience in prestige car sourcing and customer service at V12 Automobil.",
+  "/meet-the-team",
+);
 
 export default function MeetTheTeamPage() {
   return (

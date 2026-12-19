@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/page-metadata";
 import FinanceHero from "@/components/car-finance/FinanceHero";
 import FinanceIntro from "@/components/car-finance/FinanceIntro";
 import BenefitsGrid from "@/components/car-finance/BenefitsGrid";
@@ -6,11 +6,11 @@ import OptionsSplit from "@/components/car-finance/OptionsSplit";
 import OtherFinanceOptions from "@/components/car-finance/OtherFinanceOptions";
 import CtaBand from "@/components/ui/CtaBand";
 
-export const metadata: Metadata = {
-  title: "Lease Purchase | LP Car Finance | V12 Automobil",
-  description:
-    "Secure your dream supercar from V12 Automobil with Lease Purchase finance. Spread the cost with manageable monthly payments from top car finance providers.",
-};
+export const metadata = pageMetadata(
+  "Lease Purchase | LP Car Finance | V12 Automobil",
+  "See how a Lease Purchase agreement combines a deposit, monthly instalments and a final balloon payment when buying a prestige car.",
+  "/car-finance/lease-purchase",
+);
 
 const BENEFITS = [
   {
@@ -58,7 +58,6 @@ export default function LeasePurchasePage() {
   return (
     <>
       <FinanceHero
-        current="Lease Purchase (LP)"
         eyebrow="Car Finance"
         title="Lease Purchase (LP)"
         intro="At V12 Automobil, we give you access to flexible Lease Purchase (LP) options through top car finance providers. Explore a hassle-free way to purchase a performance car through LP car finance today."
