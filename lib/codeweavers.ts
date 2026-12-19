@@ -180,7 +180,7 @@ export function defaultSelection(
   );
 
   return {
-    term: product.terms.includes(term) ? term : (product.terms.at(-1) ?? term),
+    term: product.terms.includes(term) ? term : product.terms.at(-1) ?? term,
     deposit: Math.min(
       Math.max(deposit, Math.ceil(product.deposit.min)),
       product.deposit.max,
