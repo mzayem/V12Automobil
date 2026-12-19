@@ -25,9 +25,20 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
   const [loaded, setLoaded] = useState<Record<number, boolean>>({});
   const [index, setIndex] = useState(0);
   const [api, setApi] = useState<CarouselApi>();
+  // Only the first photo downloads until the visitor interacts with the card.
+  const [active, setActive] = useState(false);
+  const activate = () => setActive(true);
 
   const { images } = car;
   const hasMultiple = images.length > 1;
+
+  // The current photo and its neighbours, wrapping round like the carousel.
+  const shouldLoad = (i: number) => {
+    const distance = Math.abs(i - index);
+    return (
+      i === 0 || (active && Math.min(distance, images.length - distance) <= 1)
+    );
+  };
 
   useEffect(() => {
     if (!api) return;
@@ -75,7 +86,12 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
       transition={{ duration: 0.6, ease: REVEAL_EASE }}
       className="group"
     >
-      <div className="relative aspect-4/3 overflow-hidden rounded-lg bg-white/5">
+      <div
+        onPointerEnter={activate}
+        onTouchStart={activate}
+        onFocus={activate}
+        className="relative aspect-4/3 overflow-hidden rounded-lg bg-white/5"
+      >
         <Carousel
           setApi={setApi}
           opts={{ loop: hasMultiple }}
@@ -91,18 +107,20 @@ export default function StockCard({ car }: { car: StockCardVehicle }) {
                   {!loaded[i] && (
                     <Skeleton className="absolute inset-0 rounded-none bg-white/10" />
                   )}
-                  <Image
-                    src={image.url}
-                    alt={`${car.manufacturer} ${car.model} photo ${i + 1}`}
-                    fill
-                    quality={100}
-                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className={cn(
-                      "object-cover transition-all duration-500",
-                      loaded[i] ? "opacity-100" : "opacity-0",
-                    )}
-                    onLoad={() => setLoaded((prev) => ({ ...prev, [i]: true }))}
-                  />
+                  {shouldLoad(i) && (
+                    <Image
+                      src={image.url}
+                      alt={`${car.manufacturer} ${car.model} photo ${i + 1}`}
+                      fill
+                      quality={100}
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      className={cn(
+                        "object-cover transition-all duration-500",
+                        loaded[i] ? "opacity-100" : "opacity-0",
+                      )}
+                      onLoad={() => setLoaded((prev) => ({ ...prev, [i]: true }))}
+                    />
+                  )}
                 </Link>
               </CarouselItem>
             ))}

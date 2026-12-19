@@ -24,7 +24,7 @@ export default function Hero() {
       {/* Background image  drop your hero shot in /public/images/hero.jpg */}
 
       <Image
-        src="/images/hero_night.png"
+        src="/images/hero_night.webp"
         alt="A line-up of supercars on a cobbled London mews street at dusk"
         fill
         priority
